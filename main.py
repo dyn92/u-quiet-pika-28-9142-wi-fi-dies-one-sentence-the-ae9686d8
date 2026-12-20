@@ -15,6 +15,7 @@ ENTRY = (
 
 
 def main():
+    # Gate guard: one sentence, 163 of 240 characters, never only whitespace.
     assert "\n" not in ENTRY and 1 <= len(ENTRY) <= 240 and ENTRY.strip()
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
